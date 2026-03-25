@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inteligência Emocional</title>
+
+  <!--
+  ================================================================
+  FONTE EXTERNA — Google Fonts
+  Para trocar a fonte do site inteiro, altere apenas esta linha.
+  Fontes atuais:
+    • Títulos  → Playfair Display (serif elegante)
+    • Textos   → DM Sans (sem-serifa, fácil de ler)
+  ================================================================
+  -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+ <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="logo"> 🎮 IE</span>
+      <nav>
+        <a href="index.html" class="ativo">Início</a>
+        <a href="curiosidades.html">curiosidades</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="dicas.html">Dicas</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Brawl stars</h1>
+      <p>é classificado como um MOBA(Multiplayer Online Batlle arena).</p>
+      <a href="#curiosidades" class="btn">Descubra as curiosidades</a>
+    </div>
+  </section>
+
+  <main>
+
+    <section id="curiosidades" class="bg-areia">
+      <div class="container">
+        <h2 class="section-title">os 5 pilares</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="icone">🧠</div>
+            <h3>design e acessibilidade</h3>
+            <p>o primeiro pilar é a jogabilidade intuitiva que leva 40 minuto pot partida.</p>
+          </article>
+          <article class="card">
+            <div class="icone">🌊</div>
+            <h3>lore e starrpark</h3>
+            <p>é oque susteta o engajamento da comunidade fora das arenas.</p>
+          </article>
+          <article class="card">
+            <div class="icone">💣</div>
+            <h3>diversidade de debrawlers</h3>
+            <p>cada brawler possui mecanicas de ataque e habilidade.</p>
+          </article>
+          <article class="card">
+            <div class="icone">⛏</div>
+            <h3>cenario competitivo</h3>
+            <p>é a estrutura de eSports e o sistema de ligas ranqueadas.</p>
+          </article>
+          <article class="card">
+            <div class="icone">💬</div>
+            <h3>evolução constante</h3>
+            <p>capacidade de adaptação e renovação da supercell.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="container">
+        <div class="sobre-inner">
+          <div class="sobre-texto">
+            <h2 class="section-title" style="text-align:left;">O que é Brawl stars?</h2>
+            <p>o (brawl stars) é um jogo de ação gratuito para celulares (android e iphone).</p>
+            <p>desenvolvida pela supercell</p>
+            <a href="contato.html" class="btn btn--claro">Fale Conosco</a>
+          </div>
+          <div class="sobre-img" aria-hidden="true">❔</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dicas" class="bg-areia">
+      <div class="container">
+        <h2 class="section-title">Dicas Práticas</h2>
+        <div class="dicas-lista">
+          <article class="dica">
+            <strong>🎯 movimentação e mira</strong>
+            <p>clicar rápido no botão de tiro e prever a movimentação do adversário.</p>
+          </article>
+          <article class="dica">
+            <strong>🗺 controle de mapa</strong>
+            <p>domine o meio, uso os arbustos e fica escondido</p>
+          </article>
+          <article class="dica">
+            <strong>📦 gestão de recursos</strong>
+            <p>não gaste tudo de uma vez e poupe o super.</p>
+          </article>
+          <article class="dica">
+            <strong>⚔ combate</strong>
+            <p>zé moitinha(camping):sobreviver e ficar escondido</p>
+          </article>
+          <article class="dica">
+            <strong>composição de time</strong>
+            <p>equilbrio é tudo:um tanque,um atirador e um suporte.</p>
+          </article>
+        
+        
+        
+        
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <h2 class="section-title">Entre em Contato</h2>
+        <div class="form-wrap">
+          <form action="#" method="post" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto">
+                <option value="">Selecione um tema</option>
+                <option>Autoconhecimento</option>
+                <option>Autorregulação</option>
+                <option>Empatia</option>
+                <option>Relacionamentos</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar Mensagem ✉️</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 <strong>Inteligência Emocional</strong> · Feito com 💻 para a aula de Web Design</p>
+    </div>
+  </footer>
+
+</body>
+</html>
